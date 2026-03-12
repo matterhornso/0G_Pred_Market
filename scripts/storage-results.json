@@ -1,0 +1,182 @@
+[
+  {
+    "id": 0,
+    "question": "Will Bitcoin hit $150K by end of 2026?",
+    "rootHash": "0xf562ee4b4bad0d9fd00299fb907b72b4f1566e3af3af36b13eb2059914c47439",
+    "txHash": {
+      "txHash": "0xc78dd3a1deb40757efe9fb8a6dcc5bae7c8d26291ddfdcd514802f4515aa5d34",
+      "rootHash": "0xf562ee4b4bad0d9fd00299fb907b72b4f1566e3af3af36b13eb2059914c47439"
+    }
+  },
+  {
+    "id": 1,
+    "question": "Will Ethereum ETF surpass $50B AUM in 2026?",
+    "rootHash": "0x7123f75d4089161b8475d40c1d97faead690ac76195ec52dcc389a6d3b8ad71d",
+    "txHash": {
+      "txHash": "0x051c339b66689629c34e223878dab37e3ae66905a8489c4e8b6ba7230f974f9f",
+      "rootHash": "0x7123f75d4089161b8475d40c1d97faead690ac76195ec52dcc389a6d3b8ad71d"
+    }
+  },
+  {
+    "id": 2,
+    "question": "Will AI replace 10% of coding jobs by 2027?",
+    "rootHash": "0xe7070072e6a8faa441b05b67302dbc397fdca922517ad6e82f2045a213d2d7d2",
+    "txHash": {
+      "txHash": "0xc6294b8d482b3a5267d2e95de0e9ec0941a929f3d5b7279ad4ecf31674e37ccc",
+      "rootHash": "0xe7070072e6a8faa441b05b67302dbc397fdca922517ad6e82f2045a213d2d7d2"
+    }
+  },
+  {
+    "id": 3,
+    "question": "Will Trump win 2028 presidential election?",
+    "rootHash": "0x95be0c3df582f9921dfda9f32e8fa97f8c98ec6f2d437899146a55504d9809f3",
+    "txHash": {
+      "txHash": "0x869e87e0e2115bf22120d179a9650b52cab8f171fde6d14f1935f147dd8fc9bd",
+      "rootHash": "0x95be0c3df582f9921dfda9f32e8fa97f8c98ec6f2d437899146a55504d9809f3"
+    }
+  },
+  {
+    "id": 4,
+    "question": "Will SpaceX land humans on Mars before 2030?",
+    "rootHash": "0xdf20e4cc5f778dcf7d789e41218d71d56205fa7d9c672cb8f5a105f487bcf88b",
+    "txHash": {
+      "txHash": "0x8e259eb7058b1d38d1314c5d162d7062c4fd5ef755f0d007550b7c012e8fe04a",
+      "rootHash": "0xdf20e4cc5f778dcf7d789e41218d71d56205fa7d9c672cb8f5a105f487bcf88b"
+    }
+  },
+  {
+    "id": 5,
+    "question": "Will the Fed cut rates below 3% in 2026?",
+    "rootHash": "0x6a8b81f20048b17cbea24056b62ccc72e50d31da11c169a45dcac4227bd1f103",
+    "txHash": {
+      "txHash": "0x148a42054081d4fd837a9f8ede0778696516603447d0288e9579fd2c72f214f0",
+      "rootHash": "0x6a8b81f20048b17cbea24056b62ccc72e50d31da11c169a45dcac4227bd1f103"
+    }
+  },
+  {
+    "id": 6,
+    "question": "Will Apple release AR glasses in 2026?",
+    "rootHash": "0x32493a21246c0a9a4be35f82a9e7196b07e6dbc8d005af37e3919f3e2d4a8415",
+    "txHash": {
+      "txHash": "0xe676a5bd42c4928e72752c1ac6b4bfed6f906dd559d1ea4b29fe9e0fe77d1186",
+      "rootHash": "0x32493a21246c0a9a4be35f82a9e7196b07e6dbc8d005af37e3919f3e2d4a8415"
+    }
+  },
+  {
+    "id": 7,
+    "question": "Will Solana flip Ethereum in TVL?",
+    "rootHash": "0x345cfe237affd1fb1da5111b8582a36c83ff99841ef15e2da61d94cae05afce2",
+    "txHash": {
+      "txHash": "0x81643f9e735a309b29408dc5d0b60e5329000349f3d5047f67be5c6dbf96f283",
+      "rootHash": "0x345cfe237affd1fb1da5111b8582a36c83ff99841ef15e2da61d94cae05afce2"
+    }
+  },
+  {
+    "id": 8,
+    "question": "Will there be a ceasefire in Ukraine by end of 2026?",
+    "rootHash": "0xa17cbb03f8399a3435542fb624951751fc439084c54f72c98e2962d08ad9e7c2",
+    "txHash": {
+      "txHash": "0x78246b5c9a448f307715b419dc3a630ddb9a23fbbfa273a62833b5677a84aeba",
+      "rootHash": "0xa17cbb03f8399a3435542fb624951751fc439084c54f72c98e2962d08ad9e7c2"
+    }
+  },
+  {
+    "id": 9,
+    "question": "Will GTA 6 sell 50M copies in first month?",
+    "rootHash": "0x0e77335a0d22ea91b15dfa956f987f27cea27a39e38cb63c19dec5dd015ae993",
+    "txHash": {
+      "txHash": "0x23da5f8c3311e4f94a9f466b98917b3986512e7ab49d947145d9df231da3af2b",
+      "rootHash": "0x0e77335a0d22ea91b15dfa956f987f27cea27a39e38cb63c19dec5dd015ae993"
+    }
+  },
+  {
+    "id": 10,
+    "question": "Will 0G Chain reach $1B TVL in 2026?",
+    "rootHash": "0x5cbe5e00bc252583c01e8caa9bba9abaa8aa8c41c510dbf12bf67a12111bcdaf",
+    "txHash": {
+      "txHash": "0x83370490af948bdac5758150a84ced210c0ca8edb0f4cd1847f112bf6a427cba",
+      "rootHash": "0x5cbe5e00bc252583c01e8caa9bba9abaa8aa8c41c510dbf12bf67a12111bcdaf"
+    }
+  },
+  {
+    "id": 11,
+    "question": "Will global temperatures rise 1.5C above pre-industrial by 2027?",
+    "rootHash": "0x92b2fdbb1b41b1b34a9aac2d035990e022f76fdc438e0faddb225cdbf805eb88",
+    "txHash": {
+      "txHash": "0x811195b3767539e412b7b93a51150fc64eca47aea3564e232556fb48ed45a64a",
+      "rootHash": "0x92b2fdbb1b41b1b34a9aac2d035990e022f76fdc438e0faddb225cdbf805eb88"
+    }
+  },
+  {
+    "id": 12,
+    "question": "Will Netflix stock hit $1000?",
+    "rootHash": "0xe8ea37d0483ce94a63b6485b0c0cd194ef2070eab5de4faa198d929755b7f816",
+    "txHash": {
+      "txHash": "0x0723ab02b99ce169ce5ea2e7e8897f7e81f535ad9d87a612cf617a7bf69274c4",
+      "rootHash": "0xe8ea37d0483ce94a63b6485b0c0cd194ef2070eab5de4faa198d929755b7f816"
+    }
+  },
+  {
+    "id": 13,
+    "question": "Will a country adopt Bitcoin as legal tender in 2026?",
+    "rootHash": "0x0b172a30502c632c533e36c7d7ccf013548e9b713d4d8cafd1c4b8f7e5d9d8f0",
+    "txHash": {
+      "txHash": "0xbdea37bb14aa2fe87d0afe2e5eb33d0224293fa26c745612d68b86fad5490e45",
+      "rootHash": "0x0b172a30502c632c533e36c7d7ccf013548e9b713d4d8cafd1c4b8f7e5d9d8f0"
+    }
+  },
+  {
+    "id": 14,
+    "question": "Will OpenAI release GPT-5 before July 2026?",
+    "rootHash": "0x1fbab95d63685f59700aa12fc1dbf342fce83a04f443686d047e1ae8f5441573",
+    "txHash": {
+      "txHash": "0x8b6a6bffa962cea5343fb3170e43b40073e1d758f26aab97a9a972ef351990c4",
+      "rootHash": "0x1fbab95d63685f59700aa12fc1dbf342fce83a04f443686d047e1ae8f5441573"
+    }
+  },
+  {
+    "id": 15,
+    "question": "Will the S&P 500 reach 7000 in 2026?",
+    "rootHash": "0xaea18b74a1d02cae4abcc9333c53c5bedd645b0423b6c0edb9ea88e639f75ff4",
+    "txHash": {
+      "txHash": "0xf2be51f8654a1969f6db4d31ab7aef4e11821225ded584b8ecad90e35b0f8677",
+      "rootHash": "0xaea18b74a1d02cae4abcc9333c53c5bedd645b0423b6c0edb9ea88e639f75ff4"
+    }
+  },
+  {
+    "id": 16,
+    "question": "Will China invade Taiwan before 2028?",
+    "rootHash": "0x3477e55a1c763db5095e1568b826c006ee57c6454b0daf35f56cd3644a794b7a",
+    "txHash": {
+      "txHash": "0xdd3acff5610e82574bf69b20741d65be64e823c9c23f8075c25695a6a294f95d",
+      "rootHash": "0x3477e55a1c763db5095e1568b826c006ee57c6454b0daf35f56cd3644a794b7a"
+    }
+  },
+  {
+    "id": 17,
+    "question": "Will a memecoin reach $100B market cap?",
+    "rootHash": "0xb53b330055d79603190cf6e663ca2d4a4f3d6b76e33e199683123d6bf0c41a62",
+    "txHash": {
+      "txHash": "0xff4fcaca3f4d5d854dee1602d9520e5603e509618e2c419d280e6b7233bc8cef",
+      "rootHash": "0xb53b330055d79603190cf6e663ca2d4a4f3d6b76e33e199683123d6bf0c41a62"
+    }
+  },
+  {
+    "id": 18,
+    "question": "Will nuclear fusion achieve net energy gain commercially?",
+    "rootHash": "0x2e150ff0fee7115d2e31fafef9fd2bee1c64ad0d5d75abc34b5ecd714f5c9b67",
+    "txHash": {
+      "txHash": "0x21dac01345b7156a50ac8ca561574f8889f6b0f15c8fd0f5d7363d317ffd0680",
+      "rootHash": "0x2e150ff0fee7115d2e31fafef9fd2bee1c64ad0d5d75abc34b5ecd714f5c9b67"
+    }
+  },
+  {
+    "id": 19,
+    "question": "Will Lionel Messi win another Ballon d'Or?",
+    "rootHash": "0x3e7070c392da1982f1e51dd534e46a5c3595698834a8de4ca99a172a8524faf7",
+    "txHash": {
+      "txHash": "0xc29a02569bfd4e1f6602a2a653141b7bcc75e3892ea6dfc38eefa47214f8be45",
+      "rootHash": "0x3e7070c392da1982f1e51dd534e46a5c3595698834a8de4ca99a172a8524faf7"
+    }
+  }
+]

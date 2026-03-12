@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-card: #16161f;
+  --bg-hover: #1e1e2a;
+  --border: #2a2a3a;
+  --text-primary: #f0f0f5;
+  --text-secondary: #8888a0;
+  --accent-green: #00d4aa;
+  --accent-red: #ff4466;
+  --accent-blue: #4488ff;
+  --accent-purple: #8844ff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+}
+
+.glass {
+  background: rgba(22, 22, 31, 0.8);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+}
+
+.glow-green { box-shadow: 0 0 20px rgba(0, 212, 170, 0.15); }
+.glow-red { box-shadow: 0 0 20px rgba(255, 68, 102, 0.15); }
+
+.gradient-text {
+  background: linear-gradient(135deg, #00d4aa, #4488ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-yes {
+  background: linear-gradient(135deg, #00d4aa, #00b894);
+  color: #000;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.btn-yes:hover { transform: translateY(-1px); box-shadow: 0 4px 20px rgba(0, 212, 170, 0.3); }
+
+.btn-no {
+  background: linear-gradient(135deg, #ff4466, #ff2244);
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.btn-no:hover { transform: translateY(-1px); box-shadow: 0 4px 20px rgba(255, 68, 102, 0.3); }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: all 0.2s;
+}
+.card:hover {
+  border-color: #3a3a4a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.progress-bar {
+  height: 6px;
+  border-radius: 3px;
+  background: var(--bg-hover);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+input, select {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 10px;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+input:focus, select:focus {
+  border-color: var(--accent-blue);
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
